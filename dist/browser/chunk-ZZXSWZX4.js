@@ -1,0 +1,1 @@
+import{Ea as n,Qa as o,Ra as p,Za as r}from"./chunk-GWG6OSQN.js";var a=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=n({type:t,selectors:[["app-tournee"]],decls:2,vars:0,template:function(e,i){e&1&&(o(0,"p"),r(1," tournee works! "),p())},encapsulation:2})};export{a as TourneeComponent};

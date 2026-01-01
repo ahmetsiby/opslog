@@ -1,0 +1,1 @@
+import{O as e}from"./chunk-GWG6OSQN.js";var o=class t{KEY="isLoggedIn";isAuthenticated(){return localStorage.getItem(this.KEY)==="true"}login(){localStorage.setItem(this.KEY,"true")}logout(){localStorage.removeItem(this.KEY)}static \u0275fac=function(r){return new(r||t)};static \u0275prov=e({token:t,factory:t.\u0275fac,providedIn:"root"})};export{o as a};
